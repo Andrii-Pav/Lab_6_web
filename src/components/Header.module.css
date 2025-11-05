@@ -1,0 +1,21 @@
+.header {
+    background: #ffffff;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .08);
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 24px;
+    color: #2563eb;
+}
