@@ -1,0 +1,35 @@
+.btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.btnDark {
+    background-color: #007bff;
+    color: #ffffff;
+    border-color: #007bff;
+}
+
+.btnDark:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.btnLight {
+    background-color: #ffffff;
+    color: #374151;
+    border-color: #D1D5DB;
+}
+
+.btnLight:hover {
+    background-color: #F9FAFB;
+}

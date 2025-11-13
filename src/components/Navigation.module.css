@@ -1,0 +1,38 @@
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-grow: 1;
+}
+
+.navList {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.navLink {
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #4B5563;
+    transition: background-color 0.2s, color 0.2s;
+    white-space: nowrap;
+}
+
+.navLink:hover {
+    background-color: #F3F4F6;
+    color: #111827;
+}
+
+.navLink.active {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+.search {
+    width: 100%;
+    max-width: 300px;
+    margin-left: auto;
+}
