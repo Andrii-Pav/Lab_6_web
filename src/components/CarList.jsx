@@ -5,30 +5,56 @@ import styles from './CarList.module.css';
 const hardcodedCars = [
     {
         id: 1,
-        title: 'BMW M5 G90',
-        description: 'A high-performance sports sedan combining luxury, power, and cutting-edge technology for an exceptional driving experience.',
-        img: 'https://placehold.co/400x300/4a4a4a/ffffff?text=BMW+M5',
+        title: 'BMW 3 Series (G20)',
+        description: 'A sporty and balanced premium sedan that delivers sharp handling and modern tech.',
+        img: 'https://placehold.co/400x300/e8e8e8/aaa?text=Item+1',
+        price: 36000
     },
     {
         id: 2,
-        title: 'Mercedes-Benz C-Class',
-        description: 'A premium compact sedan that blends elegant design, advanced comfort features, and outstanding performance.',
-        img: 'https://placehold.co/400x300/4a4a4a/ffffff?text=Mercedes+C-Class',
+        title: 'Mercedes-Benz A-Class (W177)',
+        description: 'A compact luxury car with a high-tech interior and excellent comfort.',
+        img: 'https://placehold.co/400x300/e8e8e8/aaa?text=Item+2',
+        price: 30000
     },
     {
         id: 3,
-        title: 'Audi RS7',
-        description: 'A dynamic grand tourer offering impressive power, refined interior, and modern technologies for an ultimate driving thrill.',
-        img: 'https://placehold.co/400x300/4a4a4a/ffffff?text=Audi+RS7',
+        title: 'Audi Q5',
+        description: 'A popular mid-size SUV with strong performance and great interior quality.',
+        img: 'https://placehold.co/400x300/e8e8e8/aaa?text=Item+3',
+        price: 45000
+    },
+    {
+        id: 4,
+        title: 'Porsche 911',
+        description: 'An iconic sports car known for precision, power and timeless design.',
+        img: 'https://placehold.co/400x300/e8e8e8/aaa?text=Item+4',
+        price: 150000
+    },
+    {
+        id: 5,
+        title: 'Volkswagen Arteon',
+        description: 'A stylish fastback with a premium feel and practical interior space.',
+        img: 'https://placehold.co/400x300/e8e8e8/aaa?text=Item+5',
+        price: 2415
+    },
+    {
+        id: 6,
+        title: 'BMW Z4 (G29)',
+        description: 'A driver-focused roadster with rear-wheel drive and excellent open-top dynamics.',
+        img: 'https://placehold.co/400x300/e8e8e8/aaa?text=Item+6',
+        price: 50000
     },
 ];
 
 
+function CarList({ limit }) {
 
-function CarList() {
+    const carsToDisplay = limit ? hardcodedCars.slice(0, limit) : hardcodedCars;
+
     return (
         <div className={styles.carListGrid}>
-            {hardcodedCars.map((car) => (
+            {carsToDisplay.map((car) => (
                 <CarCard key={car.id} carData={car} />
             ))}
         </div>
@@ -36,4 +62,3 @@ function CarList() {
 }
 
 export default CarList;
-

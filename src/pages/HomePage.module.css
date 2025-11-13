@@ -1,0 +1,25 @@
+.homePage {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.featuredTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0;
+}
+
+.featuredSubtitle {
+    font-size: 16px;
+    color: #6B7280;
+    margin: -16px 0 0 0;
+}
+
+.viewMoreContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 16px;
+}

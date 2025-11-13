@@ -1,14 +1,15 @@
 import React from 'react';
 import Navigation from './Navigation';
 import styles from './Header.module.css';
+import { Link } from 'react-router-dom';
 
 function Header() {
     return (
         <header className={styles.header}>
             <div className={styles.container}>
-                <div className={styles.brand}>
+                <Link to="/" className={styles.brand}>
                     My Cars
-                </div>
+                </Link>
                 <Navigation />
             </div>
         </header>
@@ -16,4 +17,3 @@ function Header() {
 }
 
 export default Header;
-

@@ -1,27 +1,38 @@
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-grow: 1;
+}
+
 .navList {
     display: flex;
-    gap: 8px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+    gap: 16px;
+    align-items: center;
 }
 
 .navLink {
-    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 15px;
     font-weight: 500;
-    color: #1f2937;
-    padding: 8px 14px;
-    border: 1px solid transparent;
-    border-radius: 12px;
-    transition: background-color 0.2s;
+    color: #4B5563;
+    transition: background-color 0.2s, color 0.2s;
     white-space: nowrap;
 }
 
 .navLink:hover {
-    background-color: #f3f4f6;
+    background-color: #F3F4F6;
+    color: #111827;
 }
 
 .navLink.active {
-    background: #2563eb;
+    background-color: #007bff;
     color: #ffffff;
+}
+
+.search {
+    width: 100%;
+    max-width: 300px;
+    margin-left: auto;
 }

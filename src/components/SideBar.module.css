@@ -1,0 +1,31 @@
+.sidebar {
+    background: #ffffff;
+    border: 3px solid #007bff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .06);
+    padding: 16px;
+    height: fit-content;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+.filterGroup {
+    margin-bottom: 16px;
+}
+
+.label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+.applyButton {
+    margin-top: 24px;
+}

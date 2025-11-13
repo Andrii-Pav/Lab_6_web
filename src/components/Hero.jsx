@@ -3,21 +3,21 @@ import styles from './Hero.module.css';
 
 function Hero() {
     return (
-        <section className={styles.hero}>
-            <div className={styles.container}>
-                <div className={styles.imagePlaceholder}>
-                </div>
-                <div className={styles.content}>
-                    <h1 className={styles.heading}>Welcome to My Cars</h1>
-                    <p className={styles.text}>
-                        Find the car of your dreams in our exclusive collection.
-                        We offer the best models, great prices, and premium service.
-                    </p>
-                </div>
+        <div className={styles.hero}>
+            <div className={styles.heroImage}>
             </div>
-        </section>
+            <div className={styles.heroText}>
+                <h1 className={styles.heroTitle}>
+                    Discover the Best German Cars
+                </h1>
+                <p className={styles.heroDescription}>
+                    Find your dream car from our exclusive collection.
+                    We offer the best prices, premium quality,
+                    and a seamless purchasing experience.
+                </p>
+            </div>
+        </div>
     );
 }
 
 export default Hero;
-

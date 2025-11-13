@@ -1,5 +1,6 @@
 import React from 'react';
 import styles from './CarCard.module.css';
+import Button from '../ui-components/Button';
 
 function CarCard({ carData }) {
 
@@ -13,16 +14,19 @@ function CarCard({ carData }) {
                     alt={carData.title}
                     onError={(e) => {
                         e.target.onerror = null;
-                        e.target.src = "https://placehold.co/400x300/ccc/000?text=Image+Error";
+                        e.target.src = "https://placehold.co/400x300/e8e8e8/aaa?text=Image+Error";
                     }}
                 />
             </div>
 
             <div className={styles.cardBody}>
                 <h3 className={styles.cardTitle}>{carData.title}</h3>
-                <p className={styles.cardDescription}>
-                    {carData.description}
-                </p>
+                <p className={styles.cardDescription}>{carData.description}</p>
+
+                <div className={styles.cardFooter}>
+                    <span className={styles.cardPrice}>Price: ${carData.price}</span>
+                    <Button variant="light" fullWidth={true}>View more</Button>
+                </div>
             </div>
 
         </article>
@@ -30,4 +34,3 @@ function CarCard({ carData }) {
 }
 
 export default CarCard;
-
