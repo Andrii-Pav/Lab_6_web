@@ -1,11 +1,10 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import styles from './CarCard.module.css';
 
 function CarCard({ carData }) {
-
     return (
         <article className={styles.card}>
-
             <div className={styles.cardMedia}>
                 <img
                     className={styles.cardImg}
@@ -23,11 +22,21 @@ function CarCard({ carData }) {
                 <p className={styles.cardDescription}>
                     {carData.description}
                 </p>
-            </div>
 
+                <div className={styles.cardFooter}>
+                    <span className={styles.price}>
+                        Price: ${carData.price}
+                    </span>
+
+                    <Link to={`/catalog/${carData.id}`} className={styles.viewBtnLink}>
+                        <div className={styles.viewBtn}>
+                            View more
+                        </div>
+                    </Link>
+                </div>
+            </div>
         </article>
     );
 }
 
 export default CarCard;
-

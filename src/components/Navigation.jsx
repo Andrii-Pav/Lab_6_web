@@ -1,24 +1,33 @@
 import React from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import styles from './Navigation.module.css';
 
 function Navigation() {
+    const location = useLocation();
+
     return (
         <nav>
             <ul className={styles.navList}>
                 <li>
-                    <a href="#" className={`${styles.navLink} ${styles.active}`}>
+                    <Link
+                        to="/"
+                        className={`${styles.navLink} ${location.pathname === '/' ? styles.active : ''}`}
+                    >
                         Home
-                    </a>
+                    </Link>
                 </li>
                 <li>
-                    <a href="#" className={styles.navLink}>
+                    <Link
+                        to="/catalog"
+                        className={`${styles.navLink} ${location.pathname === '/catalog' ? styles.active : ''}`}
+                    >
                         Catalog
-                    </a>
+                    </Link>
                 </li>
                 <li>
-                    <a href="#" className={styles.navLink}>
+                    <Link to="#" className={styles.navLink}>
                         Cart
-                    </a>
+                    </Link>
                 </li>
             </ul>
         </nav>
@@ -26,4 +35,3 @@ function Navigation() {
 }
 
 export default Navigation;
-

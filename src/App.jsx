@@ -1,34 +1,31 @@
 import React from 'react';
-import styles from './App.module.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { CarProvider } from './context/CarContext';
 import Header from './components/Header';
-import Hero from './components/Hero';
 import Footer from './components/Footer';
-import CarList from './components/CarList';
+import Home from './components/Home';
+import Catalog from './components/Catalog';
+import ItemPage from './components/ItemPage';
+import styles from './App.module.css';
 
 function App() {
     return (
-        <div className={styles.app}>
-            <Header />
-            <Hero />
+        <CarProvider>
+            <Router>
+                <div className={styles.app}>
+                    <Header />
 
-            <main className={styles.mainContent}>
-                <h2>Featured Cars</h2>
-                <p>Check out our finest selection of vehicles.</p>
+                    <Routes>
+                        <Route path="/" element={<Home />} />
+                        <Route path="/catalog" element={<Catalog />} />
+                        <Route path="/catalog/:id" element={<ItemPage />} />
+                    </Routes>
 
-                <CarList />
-
-                <div className={styles.viewMoreContainer}>
-                    <button className={styles.viewMoreBtn}>
-                        View more
-                    </button>
+                    <Footer />
                 </div>
-
-            </main>
-
-            <Footer />
-        </div>
+            </Router>
+        </CarProvider>
     );
 }
 
 export default App;
-
