@@ -1,0 +1,73 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.filterBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.filtersGroup {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.select,
+.input {
+    padding: 8px 16px;
+    border: 1px solid #1f2937;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+    min-width: 150px;
+    color: #1f2937;
+    outline: none;
+}
+
+.applyBtn {
+    padding: 8px 24px;
+    background-color: white;
+    color: #1f2937;
+    border: 1px solid #1f2937;
+    border-radius: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.applyBtn:hover {
+    background-color: #1f2937;
+    color: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .filterBar {
+        flex-direction: column;
+        gap: 16px;
+        align-items: stretch;
+    }
+
+    .filtersGroup {
+        flex-direction: column;
+    }
+
+    .applyBtn {
+        width: 100%;
+    }
+}

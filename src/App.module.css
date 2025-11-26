@@ -1,0 +1,47 @@
+.app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f6f7fb;
+}
+
+.mainContent {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.mainContent h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #1f2937;
+}
+
+.mainContent p {
+    font-size: 16px;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+.viewMoreContainer {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.viewMoreBtn {
+    background-color: #4a4a4a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.viewMoreBtn:hover {
+    background-color: #333333;
+}
