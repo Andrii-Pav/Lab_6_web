@@ -1,17 +1,26 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import CarCard from './CarCard';
+import Loader from './Loader';
 import { useCars } from '../context/CarContext';
 import styles from './Catalog.module.css';
 
 function Catalog() {
-    const { cars } = useCars();
+    const { cars, loading, error, loadCars } = useCars();
     const [searchTerm, setSearchTerm] = useState('');
     const [category, setCategory] = useState('All');
     const [priceRange, setPriceRange] = useState('All');
 
+    useEffect(() => {
+        const filters = {};
+        if (category !== 'All') filters.category = category;
+        loadCars(filters);
+    }, [category, loadCars]);
+
+    if (loading) return <Loader />;
+    if (error) return <div style={{ textAlign: 'center', color: 'red' }}>Error: {error}</div>;
+
     const filteredCars = cars.filter(car => {
         const matchesSearch = car.title.toLowerCase().includes(searchTerm.toLowerCase());
-        const matchesCategory = category === 'All' || car.category === category;
 
         let matchesPrice = true;
         if (priceRange === 'low') {
@@ -22,7 +31,7 @@ function Catalog() {
             matchesPrice = car.price > 100000;
         }
 
-        return matchesSearch && matchesCategory && matchesPrice;
+        return matchesSearch && matchesPrice;
     });
 
     return (
@@ -60,10 +69,6 @@ function Catalog() {
                         onChange={(e) => setSearchTerm(e.target.value)}
                     />
                 </div>
-
-                <button className={styles.applyBtn}>
-                    Apply
-                </button>
             </div>
 
             <div className={styles.grid}>
