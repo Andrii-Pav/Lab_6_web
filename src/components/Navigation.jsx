@@ -25,7 +25,10 @@ function Navigation() {
                     </Link>
                 </li>
                 <li>
-                    <Link to="#" className={styles.navLink}>
+                    <Link
+                        to="/cart"
+                        className={`${styles.navLink} ${location.pathname === '/cart' ? styles.active : ''}`}
+                    >
                         Cart
                     </Link>
                 </li>

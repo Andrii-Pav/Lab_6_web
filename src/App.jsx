@@ -7,6 +7,7 @@ import Home from './components/Home';
 import Catalog from './components/Catalog';
 import ItemPage from './components/ItemPage';
 import styles from './App.module.css';
+import Cart from './components/Cart';
 
 function App() {
     return (
@@ -16,6 +17,7 @@ function App() {
                     <Header />
 
                     <Routes>
+                        <Route path="/cart" element={<Cart />} />
                         <Route path="/" element={<Home />} />
                         <Route path="/catalog" element={<Catalog />} />
                         <Route path="/catalog/:id" element={<ItemPage />} />

@@ -5,7 +5,12 @@ function Hero() {
     return (
         <section className={styles.hero}>
             <div className={styles.container}>
-                <div className={styles.imagePlaceholder}>
+                <div className={styles.imageWrapper}>
+                    <img
+                        src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1000&auto=format&fit=crop"
+                        alt="Luxury Car"
+                        className={styles.heroImage}
+                    />
                 </div>
                 <div className={styles.content}>
                     <h1 className={styles.heading}>Welcome to My Cars</h1>
@@ -20,4 +25,3 @@ function Hero() {
 }
 
 export default Hero;
-
