@@ -214,3 +214,23 @@
         padding-left: 0;
     }
 }
+
+.checkoutBtn {
+    padding: 12px 32px;
+    background-color: #374151;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.checkoutBtn:hover {
+    background-color: #1f2937;
+}
+
+.checkoutBtn:active {
+    transform: scale(0.98);
+}
