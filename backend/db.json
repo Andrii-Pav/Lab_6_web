@@ -1,0 +1,36 @@
+{
+    "cars": [
+        {
+            "id": 1,
+            "title": "Tesla Roadster",
+            "description": "A high-performance sports sedan combining luxury, power, and cutting-edge technology.",
+            "price": 200000,
+            "category": "Sedan",
+            "img": "https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+            "id": 2,
+            "title": "Mercedes-AMG GT R Pro",
+            "description": "A premium compact sedan that blends elegant design and advanced comfort.",
+            "price": 199000,
+            "category": "Sedan",
+            "img": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+            "id": 3,
+            "title": "Audi R8",
+            "description": "A dynamic grand tourer offering impressive power and refined interior.",
+            "price": 145000,
+            "category": "Sportback",
+            "img": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+            "id": 4,
+            "title": "Ford Expedition",
+            "description": "A luxury SUV that delivers capability and comfort in equal measure.",
+            "price": 55000,
+            "category": "SUV",
+            "img": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop"
+        }
+    ]
+}
