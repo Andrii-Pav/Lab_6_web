@@ -1,21 +1,68 @@
 .header {
-    background: #ffffff;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, .08);
-    padding: 12px 0;
-    border-bottom: 1px solid #e5e7eb;
-}
-
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 16px;
+    background-color: white;
+    color: #1f2937;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    border-bottom: 1px solid #e5e7eb;
 }
 
-.brand {
-    font-weight: 700;
+.logo {
     font-size: 24px;
-    color: #2563eb;
+    font-weight: 700;
+    color: #111827;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav a {
+    color: #4b5563;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #111827;
+}
+
+.active {
+    color: #2563eb !important;
+    font-weight: 600;
+}
+
+.authLinks {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.logoutBtn {
+    background-color: #374151;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 20px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.logoutBtn:hover {
+    background-color: #1f2937;
+}
+
+.logoutBtn:active {
+    transform: scale(0.98);
 }
